@@ -1,0 +1,56 @@
+ul{
+    list-style: none;
+}
+.contenedor{
+    background-color: aquamarine;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:"color blanco2 blanco2 blanco2 color3"
+                        "color color4 blanco2 color6 color3"
+                        "color blanco color5 blanco color3"
+                        "color blanco blanco blanco color3"
+                        "color blanco blanco blanco color3";
+}
+.color{
+    height: 5px;
+    width: 5px;
+    background-color: yellow;
+    grid-area: color;
+}
+.blanco{
+    height: 5px;
+    width: 5px;
+    background-color: white;
+    grid-area: blanco;
+}
+.color3{
+    height: 5px;
+    width: 5px;
+    background-color: yellow;
+    grid-area: color3;
+}
+.blanco2{
+    height: 5px;
+    width: 5px;
+    background-color: white;
+    grid-area: blanco2;
+}
+.color4{
+    height: 5px;
+    width: 5px;
+    background-color: yellow;
+    grid-area: color4;
+}
+.color5{
+    height: 5px;
+    width: 5px;
+    background-color: yellow;
+    grid-area: color5;
+}
+.color6{
+    height: 5px;
+    width: 5px;
+    background-color: yellow;
+    grid-area: color6;
+}
